@@ -1,0 +1,52 @@
+{
+  "fin_train": {
+    "sentences": 1014,
+    "entities": 980,
+    "by_type": {
+      "LOC": 157,
+      "PER": 648,
+      "ORG": 175
+    },
+    "dropped_misc_sentences": 4
+  },
+  "fin_valid": {
+    "sentences": 150,
+    "entities": 177,
+    "by_type": {
+      "ORG": 68,
+      "LOC": 12,
+      "PER": 97
+    },
+    "dropped_misc_sentences": 0
+  },
+  "fin_test": {
+    "sentences": 299,
+    "entities": 295,
+    "by_type": {
+      "ORG": 56,
+      "PER": 201,
+      "LOC": 38
+    },
+    "dropped_misc_sentences": 6
+  },
+  "finer_ord_test": {
+    "sentences": 300,
+    "entities": 322,
+    "by_type": {
+      "PER": 78,
+      "LOC": 93,
+      "ORG": 151
+    },
+    "dropped_sentences": 0
+  },
+  "tweetner7_test": {
+    "sentences": 300,
+    "entities": 619,
+    "by_type": {
+      "ORG": 135,
+      "LOC": 103,
+      "PER": 381
+    },
+    "dropped_out_of_schema_sentences": 2179
+  }
+}

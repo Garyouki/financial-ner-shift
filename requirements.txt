@@ -1,0 +1,10 @@
+# Versions recorded in the original run manifests (Apple M1 Pro, MPS).
+torch==2.13.0
+transformers==5.14.1
+peft==0.20.0
+pandas
+numpy
+scikit-learn
+matplotlib
+pyyaml
+huggingface_hub

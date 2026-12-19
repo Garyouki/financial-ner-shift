@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite the paper when using this code."
+title: "Reliable Financial Named Entity Recognition under Domain Shift: Confidence Estimation and Selective Prediction"
+type: software
+license: MIT
+repository-code: "https://github.com/Garyouki/financial-ner-shift"
+url: "https://arxiv.org/abs/2608.19558"
+authors:
+  - family-names: "Zheng"
+    given-names: "Zihao"
+  - family-names: "Li"
+    given-names: "Baichuan"
+  - family-names: "Yao"
+    given-names: "Junyi"
+  - family-names: "Long"
+    given-names: "Jiayu"
+preferred-citation:
+  type: article
+  title: "Reliable Financial Named Entity Recognition under Domain Shift"
+  journal: "arXiv preprint arXiv:2608.19558"
+  year: 2026
+  url: "https://arxiv.org/abs/2608.19558"
+  authors:
+    - family-names: "Zheng"
+      given-names: "Zihao"
+    - family-names: "Li"
+      given-names: "Baichuan"
+    - family-names: "Yao"
+      given-names: "Junyi"
+    - family-names: "Long"
+      given-names: "Jiayu"

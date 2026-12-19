@@ -1,0 +1,11 @@
+.venv*/
+__pycache__/
+*.py[cod]
+.DS_Store
+data/
+runs/
+outputs/
+results/*.jsonl
+results/*.csv
+results/*.json
+!results/paper/
